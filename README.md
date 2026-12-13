@@ -26,7 +26,7 @@ class PhonSeaklang:
     def __init__(self):
         self.name       = "Phon Seaklang"
         self.location   = "Phnom Penh, Cambodia 🇰🇭"
-        self.roles      = ["Data Engineer", "Data Analyst"]
+        self.roles      = ["Data Scientist", "Data Analyst"]
         self.languages  = ["Python", "SQL"]
         self.interests  = ["Big Data", "Cloud Architecture", "Data Pipelines", "Data Visualization"]
 
