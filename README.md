@@ -112,21 +112,7 @@ print(me.currently())
 
 </details>
 
----
 
-### Skills Proficiency
-
-<div align="center">
-
-| Skill | Level | Progress |
-|-------|-------|----------|
-| Python | Intermediate | ![65%](https://progress-bar.xyz/65/?scale=100&title=&width=220&color=3776AB&suffix=%) |
-| SQL / Databases | Intermediate | ![65%](https://progress-bar.xyz/65/?scale=100&title=&width=220&color=4479A1&suffix=%) |
-| Apache Kafka | Fundamental | ![45%](https://progress-bar.xyz/45/?scale=100&title=&width=220&color=58a6ff&suffix=%) |
-| Hadoop / Hive | Basic| ![30%](https://progress-bar.xyz/30/?scale=100&title=&width=220&color=66CCFF&suffix=%) |
-| Google Cloud | Fundamental | ![35%](https://progress-bar.xyz/35/?scale=100&title=&width=220&color=4285F4&suffix=%) |
-
-</div>
 
 ---
 
@@ -134,7 +120,6 @@ print(me.currently())
 
 <div align="center">
 
-![](https://img.shields.io/badge/Focus-Data%20Engineering%20%26%20Analytics-58a6ff?style=flat-square&labelColor=0d1117)
 ![](https://img.shields.io/badge/📍%20Lives-Phnom%20Penh%2C%20Cambodia-3fb950?style=flat-square&labelColor=0d1117)
 ![](https://img.shields.io/badge/🟢%20Status-Open%20to%20Work-f78166?style=flat-square&labelColor=0d1117)
 
